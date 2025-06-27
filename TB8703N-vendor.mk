@@ -18,6 +18,7 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/TB8703N/proprietary/vendor/etc/camera/msm8953_camera.xml:$(TARGET_COPY_OUT_VENDOR)/etc/camera/msm8953_camera.xml \
     vendor/lenovo/TB8703N/proprietary/vendor/etc/camera/ov5695_ccbfl05006_chromatix.xml:$(TARGET_COPY_OUT_VENDOR)/etc/camera/ov5695_ccbfl05006_chromatix.xml \
     vendor/lenovo/TB8703N/proprietary/vendor/etc/camera/ov5695_f5695ak_chromatix.xml:$(TARGET_COPY_OUT_VENDOR)/etc/camera/ov5695_f5695ak_chromatix.xml \
+    vendor/lenovo/TB8703N/proprietary/vendor/etc/camera/sp2509v_holitech_sp2565m_pad_chromatix.xml:$(TARGET_COPY_OUT_VENDOR)/etc/camera/sp2509v_holitech_sp2565m_pad_chromatix.xml \
     vendor/lenovo/TB8703N/proprietary/vendor/firmware/variant/apq/a506_zap.b00:$(TARGET_COPY_OUT_VENDOR)/firmware/variant/apq/a506_zap.b00 \
     vendor/lenovo/TB8703N/proprietary/vendor/firmware/variant/msm/a506_zap.b00:$(TARGET_COPY_OUT_VENDOR)/firmware/variant/msm/a506_zap.b00 \
     vendor/lenovo/TB8703N/proprietary/vendor/firmware/variant/apq/a506_zap.b01:$(TARGET_COPY_OUT_VENDOR)/firmware/variant/apq/a506_zap.b01 \
@@ -106,6 +107,33 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/TB8703N/proprietary/vendor/lib/libchromatix_ov5695_f5695ak_video_full.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_ov5695_f5695ak_video_full.so \
     vendor/lenovo/TB8703N/proprietary/vendor/lib/libchromatix_ov5695_f5695ak_zsl_preview.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_ov5695_f5695ak_zsl_preview.so \
     vendor/lenovo/TB8703N/proprietary/vendor/lib/libchromatix_ov5695_f5695ak_zsl_video.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_ov5695_f5695ak_zsl_video.so \
+    vendor/lenovo/TB8703N/proprietary/vendor/lib/libchromatix_sp2509v_holitech_sp2565m_pad_common.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_sp2509v_holitech_sp2565m_pad_common.so \
+    vendor/lenovo/TB8703N/proprietary/vendor/lib/libchromatix_sp2509v_holitech_sp2565m_pad_cpp_ds_chromatix.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_sp2509v_holitech_sp2565m_pad_cpp_ds_chromatix.so \
+    vendor/lenovo/TB8703N/proprietary/vendor/lib/libchromatix_sp2509v_holitech_sp2565m_pad_cpp_hfr_120.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_sp2509v_holitech_sp2565m_pad_cpp_hfr_120.so \
+    vendor/lenovo/TB8703N/proprietary/vendor/lib/libchromatix_sp2509v_holitech_sp2565m_pad_cpp_hfr_60.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_sp2509v_holitech_sp2565m_pad_cpp_hfr_60.so \
+    vendor/lenovo/TB8703N/proprietary/vendor/lib/libchromatix_sp2509v_holitech_sp2565m_pad_cpp_hfr_90.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_sp2509v_holitech_sp2565m_pad_cpp_hfr_90.so \
+    vendor/lenovo/TB8703N/proprietary/vendor/lib/libchromatix_sp2509v_holitech_sp2565m_pad_cpp_liveshot.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_sp2509v_holitech_sp2565m_pad_cpp_liveshot.so \
+    vendor/lenovo/TB8703N/proprietary/vendor/lib/libchromatix_sp2509v_holitech_sp2565m_pad_cpp_preview.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_sp2509v_holitech_sp2565m_pad_cpp_preview.so \
+    vendor/lenovo/TB8703N/proprietary/vendor/lib/libchromatix_sp2509v_holitech_sp2565m_pad_cpp_snapshot.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_sp2509v_holitech_sp2565m_pad_cpp_snapshot.so \
+    vendor/lenovo/TB8703N/proprietary/vendor/lib/libchromatix_sp2509v_holitech_sp2565m_pad_cpp_us_chromatix.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_sp2509v_holitech_sp2565m_pad_cpp_us_chromatix.so \
+    vendor/lenovo/TB8703N/proprietary/vendor/lib/libchromatix_sp2509v_holitech_sp2565m_pad_cpp_video.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_sp2509v_holitech_sp2565m_pad_cpp_video.so \
+    vendor/lenovo/TB8703N/proprietary/vendor/lib/libchromatix_sp2509v_holitech_sp2565m_pad_cpp_video_full.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_sp2509v_holitech_sp2565m_pad_cpp_video_full.so \
+    vendor/lenovo/TB8703N/proprietary/vendor/lib/libchromatix_sp2509v_holitech_sp2565m_pad_default_preview.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_sp2509v_holitech_sp2565m_pad_default_preview.so \
+    vendor/lenovo/TB8703N/proprietary/vendor/lib/libchromatix_sp2509v_holitech_sp2565m_pad_default_video.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_sp2509v_holitech_sp2565m_pad_default_video.so \
+    vendor/lenovo/TB8703N/proprietary/vendor/lib/libchromatix_sp2509v_holitech_sp2565m_pad_default_video_isp.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_sp2509v_holitech_sp2565m_pad_default_video_isp.so \
+    vendor/lenovo/TB8703N/proprietary/vendor/lib/libchromatix_sp2509v_holitech_sp2565m_pad_hfr_120.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_sp2509v_holitech_sp2565m_pad_hfr_120.so \
+    vendor/lenovo/TB8703N/proprietary/vendor/lib/libchromatix_sp2509v_holitech_sp2565m_pad_hfr_120_isp.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_sp2509v_holitech_sp2565m_pad_hfr_120_isp.so \
+    vendor/lenovo/TB8703N/proprietary/vendor/lib/libchromatix_sp2509v_holitech_sp2565m_pad_hfr_60.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_sp2509v_holitech_sp2565m_pad_hfr_60.so \
+    vendor/lenovo/TB8703N/proprietary/vendor/lib/libchromatix_sp2509v_holitech_sp2565m_pad_hfr_60_isp.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_sp2509v_holitech_sp2565m_pad_hfr_60_isp.so \
+    vendor/lenovo/TB8703N/proprietary/vendor/lib/libchromatix_sp2509v_holitech_sp2565m_pad_hfr_90.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_sp2509v_holitech_sp2565m_pad_hfr_90.so \
+    vendor/lenovo/TB8703N/proprietary/vendor/lib/libchromatix_sp2509v_holitech_sp2565m_pad_hfr_90_isp.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_sp2509v_holitech_sp2565m_pad_hfr_90_isp.so \
+    vendor/lenovo/TB8703N/proprietary/vendor/lib/libchromatix_sp2509v_holitech_sp2565m_pad_liveshot_isp.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_sp2509v_holitech_sp2565m_pad_liveshot_isp.so \
+    vendor/lenovo/TB8703N/proprietary/vendor/lib/libchromatix_sp2509v_holitech_sp2565m_pad_postproc.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_sp2509v_holitech_sp2565m_pad_postproc.so \
+    vendor/lenovo/TB8703N/proprietary/vendor/lib/libchromatix_sp2509v_holitech_sp2565m_pad_preview_isp.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_sp2509v_holitech_sp2565m_pad_preview_isp.so \
+    vendor/lenovo/TB8703N/proprietary/vendor/lib/libchromatix_sp2509v_holitech_sp2565m_pad_snapshot_isp.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_sp2509v_holitech_sp2565m_pad_snapshot_isp.so \
+    vendor/lenovo/TB8703N/proprietary/vendor/lib/libchromatix_sp2509v_holitech_sp2565m_pad_video_full_isp.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_sp2509v_holitech_sp2565m_pad_video_full_isp.so \
+    vendor/lenovo/TB8703N/proprietary/vendor/lib/libchromatix_sp2509v_holitech_sp2565m_pad_zsl_preview.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_sp2509v_holitech_sp2565m_pad_zsl_preview.so \
+    vendor/lenovo/TB8703N/proprietary/vendor/lib/libchromatix_sp2509v_holitech_sp2565m_pad_zsl_video.so:$(TARGET_COPY_OUT_VENDOR)/lib/libchromatix_sp2509v_holitech_sp2565m_pad_zsl_video.so \
     vendor/lenovo/TB8703N/proprietary/vendor/lib/libflash_pmic.so:$(TARGET_COPY_OUT_VENDOR)/lib/libflash_pmic.so \
     vendor/lenovo/TB8703N/proprietary/vendor/lib/libjpegdhw.so:$(TARGET_COPY_OUT_VENDOR)/lib/libjpegdhw.so \
     vendor/lenovo/TB8703N/proprietary/vendor/lib/libjpegdmahw.so:$(TARGET_COPY_OUT_VENDOR)/lib/libjpegdmahw.so \
@@ -181,6 +209,7 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/TB8703N/proprietary/vendor/lib/libmmcamera_ppbase_module.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_ppbase_module.so \
     vendor/lenovo/TB8703N/proprietary/vendor/lib/libmmcamera_qtech_f5695ak_eeprom.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_qtech_f5695ak_eeprom.so \
     vendor/lenovo/TB8703N/proprietary/vendor/lib/libmmcamera_qtech_imx219_fx219aq_eeprom.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_qtech_imx219_fx219aq_eeprom.so \
+    vendor/lenovo/TB8703N/proprietary/vendor/lib/libmmcamera_sp2509v_holitech_sp2565m_pad.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_sp2509v_holitech_sp2565m_pad.so \
     vendor/lenovo/TB8703N/proprietary/vendor/lib/libmmcamera_sw_tnr.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_sw_tnr.so \
     vendor/lenovo/TB8703N/proprietary/vendor/lib/libmmcamera_thread_services.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_thread_services.so \
     vendor/lenovo/TB8703N/proprietary/vendor/lib/libmmcamera_tintless_algo.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmmcamera_tintless_algo.so \

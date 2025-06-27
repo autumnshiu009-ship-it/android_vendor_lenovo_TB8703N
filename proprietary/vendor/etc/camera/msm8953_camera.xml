@@ -85,6 +85,28 @@ LensInfo : Information of the lens present in the module.
 
 <CameraConfigurationRoot>
   <CameraModuleConfig>
+	<CameraId>2</CameraId>
+	<SensorName>sp2509v_holitech_sp2565m_pad</SensorName>
+	<ChromatixName>sp2509v_holitech_sp2565m_pad_chromatix</ChromatixName>
+	<ModesSupported>1</ModesSupported>
+	<Position>FRONT</Position>
+	<MountAngle>270</MountAngle>
+	<CSIInfo>
+	  <CSIDCore>2</CSIDCore>
+	  <LaneMask>0x3</LaneMask>
+	  <LaneAssign>0x4320</LaneAssign>
+	  <ComboMode>0</ComboMode>
+	</CSIInfo>
+	<LensInfo>
+	  <FocalLength>2.45</FocalLength>
+	  <FNumber>2.2</FNumber>
+	  <TotalFocusDistance>0.550</TotalFocusDistance>
+	  <HorizontalViewAngle>72.95</HorizontalViewAngle>
+	  <VerticalViewAngle>57.60</VerticalViewAngle>
+	  <MinFocusDistance>0.257</MinFocusDistance>
+	</LensInfo>
+  </CameraModuleConfig>
+  <CameraModuleConfig>
     <CameraId>2</CameraId>
     <SensorName>ov5695_f5695ak</SensorName>
     <EepromName>qtech_f5695ak</EepromName>
